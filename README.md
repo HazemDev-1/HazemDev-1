@@ -1,6 +1,10 @@
 ﻿# Hi, I'm Hazem 👋
 
-Full-stack developer building web apps with **React + TypeScript** on the front end and **C# / ASP.NET Core** on the back end. Based in Giza, Egypt. By day I troubleshoot payment API integrations at a fintech company; the rest of the time I build and test things.
+Frontend Developer | Technical Support Specialist | Fintech
+
+Building responsive web applications and developing practical solutions through clean, maintainable code.
+
+I have a background in frontend development and hands-on experience in technical support within the fintech industry, with exposure to payment systems, API integrations, and troubleshooting.
 
 ## Featured projects
 
